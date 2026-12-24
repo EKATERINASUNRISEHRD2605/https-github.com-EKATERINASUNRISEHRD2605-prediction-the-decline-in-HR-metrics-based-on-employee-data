@@ -1,0 +1,901 @@
+﻿EmpID,FirstName,LastName,Title,AttritionProbability,DesiredSalaryPrediction,SatisfactionScorePrediction
+1222,Lev,Nikitin,Enterprise Architect,0.25714850161846114,441665,3
+3175,Vladimir,Orlov,Production Technician II,0.0924044014535341,134787,4
+2594,Oleg,Orlov,IT Support,0.06869044383874655,124766,4
+3672,Grigory,Suvorov,Production Technician I,0.02906546189568142,90180,4
+2795,Pavel,Borisov,Production Technician I,0.04118700891955501,48458,4
+1183,Maria,Borisova,Production Technician I,0.01949802489441589,90853,4
+3429,Sofia,Orlova,Production Technician I,0.025220817765403223,95535,4
+3231,Oleg,Mikhailov,Production Technician I,0.06814270543000438,118648,4
+2736,Kirill,Andreev,Senior BI Developer,0.2862349716686955,267852,3
+3447,Lev,Bogdanov,Sr. Network Engineer,0.15888450489617906,177234,4
+1025,Ivan,Nikitin,Production Technician II,0.07961784081134078,137144,4
+1031,Galina,Semenova,Production Technician I,0.17906187520327796,95685,4
+3479,Alexander,Kuzmin,Sales Manager,0.028182389323029734,216078,4
+2269,Sergey,Kovalev,Network Engineer,0.12918548904236848,119745,4
+3110,Nikolay,Sokolov,Production Technician I,0.07849607531877285,87690,4
+1453,Alexandra,Nikolaeva,Software Engineer,0.1272564000901409,229680,3
+2757,Nadezhda,Makarova,Production Technician I,0.03227292564417034,108847,4
+2530,Daniil,Zaitsev,Production Technician II,0.018781943144612723,145426,5
+3120,Vladimir,Borisov,Production Manager,0.6195959500751015,207946,3
+1589,Konstantin,Stepanov,Production Technician I,0.03653425816580804,55870,4
+2573,Irina,Kiseleva,Production Technician I,0.40146444540861204,98018,3
+2446,Anton,Tikhonov,Data Architect,0.02795144273005459,331317,4
+1988,Nikolay,Tikhonov,Area Sales Manager,0.10895511459279655,123045,3
+2521,Yana,Belyaeva,Production Technician I,0.3186660715679692,82139,3
+2647,Roman,Borisov,Production Technician II,0.04048268407222816,145564,4
+2946,Victoria,Sidorova,IT Support,0.018132423875453215,117648,4
+1146,Lev,Savin,Area Sales Manager,0.1257741074350613,156523,4
+1992,Svetlana,Pavlova,Sr. Accountant,0.226330404628949,157758,3
+2307,Anton,Titov,Area Sales Manager,0.13796072350499514,135398,4
+3966,Yana,Tikhonova,Data Analyst,0.17116308481964718,158090,3
+2531,Denis,Zhukov,Production Technician I,0.08527978467563904,86817,3
+3148,Lilia,Vinogradova,Production Manager,0.009371577515472662,246138,4
+2990,Ksenia,Komarova,Production Technician I,0.16058106503690017,97295,4
+2569,Egor,Baranov,Production Manager,0.2583898313285261,184752,3
+3771,Ksenia,Popova,Production Technician I,0.05506394612753798,93940,4
+2820,Alexander,Semenov,Production Technician I,0.029385572988863073,71228,4
+2939,Anastasia,Guseva,Software Engineer,0.18571440311762794,228998,4
+2952,Irina,Semenova,Production Technician I,0.04762310570225337,106373,4
+3981,Ludmila,Tarasova,Production Technician II,0.1565512777158693,144693,4
+3833,Alexandra,Nikitina,Production Manager,0.024615499236715396,189914,4
+3060,Denis,Pavlov,Production Technician I,0.11924397892969398,103061,4
+1395,Vsevolod,Semenov,Software Engineer,0.209362507887256,273234,4
+2558,Anton,Frolov,Production Technician II,0.017841901113780458,156756,4
+1384,Kirill,Karpov,Data Analyst,0.16123204025071391,177975,3
+2474,Elena,Morozova,Production Technician I,0.3874511877134686,81899,3
+2157,Irina,Nikitina,Production Technician I,0.11419985589760619,94243,3
+2709,Roman,Komarov,Production Technician I,0.09186343320314865,115591,3
+3543,Natalia,Smirnova,BI Director,0.03575730082805238,506825,5
+2311,Sergey,Kudryavtsev,Production Technician I,0.17135307354399013,82437,3
+3853,Anna,Novikova,Production Technician II,0.12842299010706917,124262,3
+2158,Nikita,Sokolov,Production Technician I,0.10235561152047101,87715,4
+3769,Grigory,Pavlov,Production Technician I,0.014628757318027428,67272,4
+2741,Veronika,Borisova,Production Technician II,0.2523135637820291,121476,4
+1702,Nikolay,Frolov,Production Technician I,0.28527520791837546,90005,3
+2768,Ivan,Stepanov,Production Technician II,0.08181424164779155,145373,4
+2123,Vera,Pavlova,Production Technician I,0.20038858458553696,98283,3
+2841,Vera,Andreeva,Production Technician I,0.0765449733197672,104670,4
+2601,Mikhail,Egorov,Production Technician I,0.027738508409174162,86622,4
+1250,Dmitry,Belyaev,Production Technician I,0.030286381053184284,103190,3
+3011,Polina,Grigorieva,Production Technician II,0.058525756489362896,99246,4
+2655,Ivan,Sorokin,Production Technician I,0.020138980484457576,103914,4
+2780,Nikolay,Krylov,Area Sales Manager,0.44891001366831756,134210,3
+2357,Konstantin,Vinogradov,Senior BI Developer,0.3925479793725317,234226,3
+2872,Yana,Belyaeva,Production Technician I,0.608048629798196,54000,3
+1723,Lilia,Novikova,Accountant I,0.3001827742677085,140646,4
+1511,Mikhail,Tikhonov,Production Technician II,0.02050911244082222,104642,4
+2262,Kristina,Baranova,Production Technician I,0.18088593188579896,134373,4
+3154,Ludmila,Ivanova,Production Technician I,0.012191235170300331,82128,4
+3300,Nadezhda,Mikhailova,Production Technician I,0.2767795645094118,96484,3
+1163,Nikolay,Mironov,Production Technician I,0.17646324150409495,57262,3
+3744,Yulia,Guseva,IT Support,0.07327313555764818,116575,4
+1152,Stanislav,Semenov,Production Technician I,0.15752343488926324,74371,3
+1935,Polina,Zakharova,Production Technician II,0.13689229567715222,129948,3
+3696,Ksenia,Vorobieva,Production Manager,0.04054261937714301,196594,4
+3395,Ilya,Alekseev,Production Technician I,0.09230150593430583,79140,3
+3320,Marina,Karpova,Production Technician I,0.10397776128460369,87189,3
+3831,Stanislav,Borisov,Production Technician I,0.11931067583853482,70703,3
+2634,Egor,Kolesnikov,Accountant I,0.05389544629897484,128478,4
+3355,Ivan,Ivanov,Production Technician I,0.05276350699583915,75014,4
+1332,Yana,Nikitina,Production Technician I,0.008333846031085525,74766,4
+3777,Anna,Zakharova,Production Technician I,0.10529760104970465,54531,4
+1011,Ludmila,Zaitseva,Production Technician I,0.018245200551792667,116158,4
+2843,Alexandra,Grigorieva,Data Analyst,0.07400756928888845,194513,3
+2546,Daniil,Krylov,Production Manager,0.1507698968063488,165771,3
+1046,Anton,Zakharov,Area Sales Manager,0.017712727166905546,112260,3
+1662,Polina,Sokolova,Production Manager,0.6473451816786492,187328,3
+2272,Natalia,Orlova,Area Sales Manager,0.13971955206058148,148996,3
+2433,Stanislav,Frolov,Production Technician I,0.01747432925324725,59204,4
+2938,Kirill,Tarasov,Principal Data Architect,0.05024023658602043,535222,4
+3493,Sofia,Fedorova,Area Sales Manager,0.103658897653214,134276,3
+3392,Victor,Belyaev,Production Technician I,0.17296408999528132,124455,4
+2914,Mikhail,Zakharov,Area Sales Manager,0.049865640373095266,195711,4
+1020,Vladimir,Semenov,Area Sales Manager,0.2256407734037306,133830,3
+2368,Anastasia,Nikitina,Production Technician I,0.030237625308809846,67633,4
+1832,Vladimir,Borisov,Production Technician II,0.5292648150398128,103608,3
+2415,Marina,Tarasova,Network Engineer,0.18869261344559848,126268,3
+3928,Mikhail,Rodionov,Production Technician I,0.02788430166388631,116353,4
+1123,Pavel,Volkov,Production Technician I,0.04595025225765221,91055,4
+1479,Victoria,Belyaeva,Production Technician I,0.04142799723122591,109088,4
+2491,Kirill,Kuzmin,Production Manager,0.11434714617466486,187802,4
+2714,Yulia,Guseva,Production Manager,0.07204780122206039,158217,4
+3390,Vsevolod,Bogdanov,Production Technician I,0.37898882911235027,95163,4
+1360,Roman,Tarasov,Software Engineering Manager,0.33850776758441325,372938,3
+2109,Lilia,Makarova,Area Sales Manager,0.27918113026376223,165926,3
+2517,Ksenia,Ivanova,Production Technician I,0.043917052406321794,102889,4
+2724,Lilia,Mikhailova,Production Technician I,0.05092824699387276,99867,4
+3460,Elizaveta,Sokolova,Production Technician I,0.06403793875448442,53369,3
+3875,Natalia,Vasilieva,Production Technician I,0.2719704269559754,107684,4
+2637,Alexandra,Kiseleva,IT Support,0.04704577971555545,102535,3
+2029,Nikolay,Novikov,Production Technician II,0.027875895320375352,137249,4
+2419,Valeria,Savina,Production Technician II,0.06923489149028295,104752,4
+2373,Denis,Tikhonov,Production Technician I,0.14673975135913409,111865,3
+1007,Andrey,Popov,Production Technician I,0.043795476675487596,93108,4
+1902,Daria,Kudryavtseva,Production Technician I,0.08662412171864427,86372,4
+3768,Ivan,Mikhailov,Area Sales Manager,0.46223813381446227,157123,3
+2949,Artem,Ershov,Production Technician II,0.09256865718943148,128426,4
+2904,Dmitry,Belov,Production Technician I,0.10533653906297392,85041,4
+2195,Valeria,Vasilieva,Production Technician II,0.08478073653010391,140070,4
+3095,Oleg,Egorov,Production Technician I,0.025658027788630636,81630,4
+3374,Ksenia,Titova,Data Analyst,0.603181840753971,207354,3
+3072,Kristina,Vorobieva,Production Manager,0.23951170774022426,189068,3
+2290,Ksenia,Baranova,Area Sales Manager,0.08840189519991888,182248,5
+2811,Victor,Pavlov,Production Manager,0.06791616818185651,166070,4
+3720,Elizaveta,Kovaleva,Production Technician I,0.2836422645321041,107914,4
+3076,Stanislav,Bogdanov,Production Technician II,0.007714497687056884,194367,5
+3068,Pavel,Semenov,Director of Operations,0.13213006682548437,411213,4
+2832,Stanislav,Tikhonov,Production Technician I,0.054942926411679784,100139,4
+3757,Mikhail,Smirnov,Production Technician I,0.29159792125606077,106757,4
+3525,Dmitry,Fedorov,Production Technician I,0.057789320356584975,95977,4
+1341,Nikita,Frolov,Production Technician I,0.02251243750845457,118529,5
+3742,Victor,Tikhonov,Production Technician I,0.05699213000170244,87498,4
+3445,Galina,Ershova,Software Engineer,0.01963111892620586,152531,4
+3976,Olga,Stepanova,Production Technician I,0.11755436517312597,83011,4
+3249,Yulia,Mikhailova,Software Engineer,0.06645712171537944,253838,4
+2365,Grigory,Kudryavtsev,Production Technician I,0.034268605495547,60536,4
+3876,Nikolay,Smirnov,Production Technician I,0.030715935853866304,97156,3
+3311,Tatyana,Volkova,Production Technician I,0.048986083009857115,110958,4
+3278,Elizaveta,Vorobieva,Production Technician I,0.07037328259358631,93379,3
+2133,Marina,Makarova,Production Technician I,0.1131501663096666,93921,3
+2325,Yuri,Bogdanov,Production Technician I,0.20217019083365761,82176,4
+3198,Ekaterina,Sidorova,Production Technician I,0.04123429854600793,57780,4
+1722,Veronika,Bogdanova,Production Technician II,0.04565315993611527,129815,3
+2041,Artem,Alekseev,Network Engineer,0.1693486680739304,194830,4
+2508,Kristina,Zhukova,Production Technician I,0.020202671218331806,105479,4
+3508,Ilya,Vlasov,Production Technician II,0.03607022109060201,138567,3
+1405,Dmitry,Novikov,Production Technician I,0.15818752264384886,96446,3
+3969,Nadezhda,Komarova,Production Technician II,0.02459067138755916,163086,4
+1839,Denis,Kolesnikov,BI Developer,0.12486294731497954,210355,4
+2746,Daria,Krylova,Production Manager,0.17082511625611457,261036,4
+1274,Vadim,Krylov,IT Support,0.082213738328335,150518,4
+1231,Polina,Savina,Area Sales Manager,0.11178477103961572,183454,4
+1574,Ksenia,Grigorieva,Production Technician I,0.3715350022679276,88078,3
+2760,Oksana,Belyaeva,Production Technician I,0.10487073204511177,109052,3
+3250,Vsevolod,Ivanov,Production Technician I,0.22276917206075172,86560,3
+2915,Veronika,Tikhonova,Sales Manager,0.6874237242410839,215942,2
+1490,Ilya,Novikov,Production Technician II,0.47565342741623134,112580,3
+1154,Nadezhda,Mikhailova,Production Technician I,0.06198365433556983,78874,3
+3586,Nikolay,Sidorov,Area Sales Manager,0.03771813839846155,164713,4
+3238,Nikolay,Andreev,Production Technician I,0.020335192740976067,105868,4
+2907,Kristina,Karpova,Sales Manager,0.03249589120122841,208019,4
+1735,Daniil,Vinogradov,Production Technician II,0.03384873629331093,111916,4
+2487,Artem,Vinogradov,Software Engineer,0.006349248898471516,271163,4
+3074,Artem,Semenov,Production Technician II,0.6526918894269433,131285,3
+3351,Ivan,Kudryavtsev,Production Technician I,0.24144735114336816,68080,4
+1001,Anton,Suvorov,Software Engineer,0.11623973195671516,203059,4
+1861,Dmitry,Semenov,Sales Manager,0.011598166035374136,228293,5
+1821,Denis,Makarov,Production Technician II,0.0341409048793783,130880,4
+3015,Vsevolod,Kozlov,Area Sales Manager,0.18162015598676223,169022,4
+3934,Veronika,Vinogradova,Sr. Network Engineer,0.26023963510809667,293112,4
+2592,Maxim,Medvedev,Area Sales Manager,0.20243679019127683,125534,3
+1753,Pavel,Orlov,IT Director,0.28751201084679645,469099,4
+2055,Sofia,Vasilieva,Data Analyst,0.02822821384874843,209102,3
+1280,Galina,Ivanova,Production Technician I,0.2038145505005407,89963,3
+3787,Vladimir,Gusev,Area Sales Manager,0.12674311945504646,124783,4
+2566,Elena,Guseva,Area Sales Manager,0.11168129582000205,200896,4
+3816,Ekaterina,Stepanova,BI Developer,0.39239757103113165,184079,3
+2747,Yulia,Egorova,Data Analyst,0.7706350569609238,193904,3
+2399,Anastasia,Kiseleva,Production Technician I,0.017595831953870045,86727,4
+2818,Maria,Belova,Production Technician I,0.048363385300093695,87420,3
+1340,Yana,Savina,Production Technician I,0.021029287614518447,105954,4
+2119,Maxim,Titov,Production Manager,0.07868671762454178,230206,5
+3495,Kristina,Kuzmina,Production Technician II,0.11469189334189424,75333,4
+3608,Pavel,Sorokin,Production Technician I,0.16072557771502272,97577,4
+1937,Svetlana,Andreeva,Production Technician II,0.03380808262503938,117926,4
+2665,Anna,Egorova,Sr. Network Engineer,0.04252111424731176,302873,4
+1617,Anton,Zhukov,Sr. Network Engineer,0.03178847920082211,267966,4
+1504,Maria,Vinogradova,Production Technician I,0.35249493184648045,84836,3
+3422,Polina,Krylova,Production Technician II,0.010320240470796584,150730,4
+2794,Daria,Kozlova,Production Technician I,0.1652499004842415,115038,3
+2091,Alexey,Pavlov,Production Technician I,0.17901210254291794,84006,3
+3868,Maria,Vorobieva,Production Technician I,0.10285112418787622,107800,3
+2194,Maria,Kiseleva,Database Administrator,0.36626429524259535,238394,3
+2556,Denis,Orlov,Production Technician II,0.09574913439263111,98104,3
+2371,Tatyana,Lebedeva,Production Technician I,0.027047985224933083,45212,4
+2602,Valeria,Andreeva,Production Technician I,0.030044561314938677,101498,4
+3186,Anton,Kudryavtsev,Production Technician I,0.023714358702470458,89696,4
+3396,Galina,Suvorova,Production Technician I,0.03838144580880293,71203,4
+2525,Oleg,Frolov,Data Analyst,0.04619848874269267,216725,4
+2412,Nikita,Zakharov,Production Technician I,0.10307603489249174,108027,4
+3265,Valeria,Tikhonova,Software Engineer,0.25763103155372863,171334,3
+3566,Svetlana,Novikova,Area Sales Manager,0.45511053029295384,147894,3
+1637,Kristina,Zakharova,Production Technician I,0.1734050494316607,49299,3
+2165,Artem,Morozov,Production Technician II,0.07814565198004969,100262,3
+3507,Pavel,Volkov,Production Technician I,0.5820968966136582,78896,3
+2604,Natalia,Fedorova,Software Engineer,0.00968332846459391,281279,5
+3161,Veronika,Kovaleva,Production Technician II,0.06554413777230968,120353,3
+3336,Nikita,Petrov,Production Technician II,0.05209244615610636,136383,4
+1716,Maxim,Kozlov,Area Sales Manager,0.11767077925029348,164272,4
+1069,Denis,Ivanov,Area Sales Manager,0.10658101052909487,149123,4
+3839,Alina,Kiseleva,Production Technician II,0.17174069274575987,64252,4
+2503,Dmitry,Volkov,Production Technician II,0.05742315765594387,157335,4
+3555,Anton,Stepanov,Production Technician I,0.016194038812183894,89808,4
+1909,Olga,Baranova,Production Technician I,0.020661494102487344,123049,4
+1322,Alexander,Makarov,Data Analyst,0.200696346036368,203987,3
+3322,Svetlana,Kolesnikova,BI Developer,0.11655191148531371,213247,3
+3305,Pavel,Pavlov,Area Sales Manager,0.36996829883745874,157981,3
+1072,Veronika,Tarasova,Software Engineer,0.052174423964574716,224200,4
+2465,Galina,Mironova,Production Technician I,0.01737478752897316,107082,4
+3417,Yuri,Bogdanov,Area Sales Manager,0.06694392195008908,160954,4
+2111,Kristina,Kovaleva,Production Technician II,0.01798385768508851,140561,4
+2077,Marina,Orlova,Production Technician I,0.06476150302852349,92315,3
+2562,Mikhail,Savin,Production Technician II,0.10095488743704048,117903,3
+1421,Svetlana,Semenova,Enterprise Architect,0.2655868498595528,302581,3
+1217,Alexander,Zaitsev,Shared Services Manager,0.16697221145096927,225989,4
+3936,Veronika,Zaitseva,Production Technician I,0.29908567160855304,88120,3
+2927,Yana,Orlova,Production Technician I,0.02118783048204452,97478,4
+3091,Alina,Zaitseva,Production Technician I,0.021309672880093642,61160,4
+1870,Daniil,Semenov,Production Technician I,0.014866123535529827,95923,4
+1241,Svetlana,Zhukova,Production Technician I,0.20807123468712246,89429,3
+3948,Daria,Sidorova,Production Technician I,0.0644830260743001,99834,4
+2245,Egor,Alekseev,Production Technician I,0.13367818479793953,57602,3
+2228,Daniil,Lebedev,Production Technician I,0.04976843713316698,113788,4
+3655,Egor,Vinogradov,Accountant I,0.053105993363796136,162237,4
+2354,Alexey,Vlasov,Production Technician I,0.08925466117808148,91814,3
+3028,Elizaveta,Borisova,Production Technician I,0.25416876184594417,97380,4
+3103,Oleg,Lebedev,Production Technician I,0.0491171112563497,97006,3
+3517,Anna,Sidorova,IT Support,0.10765252822416277,141836,3
+1468,Oksana,Kovaleva,Production Technician I,0.04003037802851017,95120,4
+2337,Oksana,Komarova,Production Technician I,0.01397605026936365,126733,4
+2917,Natalia,Kuznetsova,Production Technician I,0.035576455693227635,97317,4
+1860,Sergey,Vlasov,Production Technician II,0.05288365656090705,125526,4
+2049,Kristina,Ershova,Production Technician I,0.04153057396837865,97845,4
+3554,Kirill,Belov,Production Technician I,0.05443685157870902,80006,3
+3484,Lev,Kiselev,Production Technician I,0.06911390016824061,86948,4
+3048,Victor,Kiselev,Area Sales Manager,0.08082194687523574,175510,4
+2819,Marina,Vlasova,Production Technician I,0.03768953892230992,118549,5
+3106,Vadim,Semenov,IT Manager - DB,0.03189832730552445,301227,4
+3210,Denis,Kozlov,IT Director,0.021367871401444215,529748,4
+3087,Irina,Morozova,Production Technician II,0.046434580275238495,170181,4
+3995,Mikhail,Morozov,Production Technician I,0.14843296555778127,81595,3
+2889,Artem,Karpov,Production Technician I,0.057944710213693365,64063,3
+1819,Tatyana,Mironova,Production Technician II,0.07115027633130966,128395,3
+3204,Lev,Kovalev,Production Technician I,0.04249242171268128,88744,4
+3614,Nikita,Kiselev,Production Technician I,0.10130889122908142,102350,4
+3234,Yana,Zaitseva,Production Technician I,0.04387053842287407,95114,4
+3233,Oksana,Fedorova,Production Technician I,0.5416023528388787,94705,3
+1961,Andrey,Lebedev,Production Technician I,0.20501390328764993,112108,4
+2636,Olga,Vorobieva,Production Technician I,0.15403616498182707,111131,4
+3346,Olga,Guseva,Production Technician I,0.2761571111543076,89366,3
+1588,Yana,Volkova,Production Technician II,0.11932961304912977,122839,3
+1783,Vsevolod,Nikitin,Production Technician I,0.017283570924177667,137924,4
+3480,Valeria,Rodionova,BI Director,0.011340732735603369,504906,5
+3895,Daniil,Sokolov,IT Support,0.06403650184835905,99000,3
+2522,Yana,Nikolaeva,Production Technician I,0.0299417109478396,99451,4
+1959,Stanislav,Komarov,Software Engineer,0.02391379745607991,226582,4
+1657,Oleg,Tarasov,Production Technician I,0.0654285126371477,53362,3
+2862,Nikita,Vorobiev,Production Technician II,0.021777315040367576,175330,4
+2099,Kristina,Mikhailova,Production Technician II,0.058992964795755456,125434,3
+3047,Olga,Vlasova,Area Sales Manager,0.032617047624495354,212391,4
+2678,Maxim,Nikitin,Software Engineer,0.013322253558058144,229161,4
+1048,Elena,Kolesnikova,Production Technician II,0.036968578120885436,163518,5
+1140,Victor,Semenov,Production Technician I,0.030696886553680518,90496,4
+2782,Kristina,Karpova,Production Technician II,0.26637782499427454,141583,3
+1967,Oleg,Makarov,Area Sales Manager,0.06418961998322588,124601,4
+1864,Ksenia,Vorobieva,Production Technician I,0.12760275137112018,100815,3
+1169,Vera,Smirnova,Production Technician I,0.09924370238373365,91297,3
+2595,Alexey,Baranov,Production Technician II,0.019296693789820508,123933,4
+1592,Alexandra,Mikhailova,Production Technician I,0.02944182704002529,83977,4
+3477,Konstantin,Popov,Administrative Assistant,0.03293457110980192,94252,4
+2409,Anastasia,Semenova,Sales Manager,0.14271434654895487,225153,3
+1370,Roman,Kuznetsov,IT Manager - DB,0.05502430522416271,351669,5
+2464,Victor,Smirnov,IT Support,0.023821930198374457,107035,5
+2106,Lev,Petrov,Production Manager,0.07446469771875697,225946,4
+1602,Maria,Semenova,Area Sales Manager,0.23407754209404522,131273,3
+2206,Vera,Grigorieva,IT Manager - Support,0.049647472123039924,233208,4
+3827,Ekaterina,Zakharova,Production Technician II,0.13630545061647295,125456,3
+2803,Maxim,Karpov,Production Technician I,0.027741066158692346,99308,4
+2705,Anton,Vinogradov,Production Technician I,0.04457969923450733,86531,4
+3921,Galina,Ershova,Production Manager,0.1081003375425364,198562,4
+3569,Lev,Kiselev,Production Manager,0.08622523515756834,245764,4
+2096,Artem,Fedorov,Sr. Network Engineer,0.1609326140992443,267787,4
+1931,Ksenia,Popova,Production Technician II,0.029647185855011356,123208,3
+3652,Yulia,Kuznetsova,Production Technician I,0.015720685238193928,120261,4
+1318,Victor,Morozov,Production Technician I,0.10260450216151826,91551,4
+1082,Valeria,Bogdanova,Area Sales Manager,0.049567304761981845,145207,4
+1333,Konstantin,Smirnov,Production Technician II,0.12194603814293839,93751,3
+2083,Sofia,Petrova,Production Technician II,0.029851657719378522,134162,4
+2752,Grigory,Nikolaev,Production Technician I,0.03349915827406754,109074,4
+1808,Ilya,Popov,Production Technician II,0.014341553744039842,144799,4
+2648,Ilya,Krylov,Production Technician II,0.03826767026090429,141097,4
+3593,Ivan,Volkov,Production Technician I,0.07546026219058921,49251,3
+2814,Grigory,Nikitin,Data Analyst,0.02074535012666361,208806,4
+1977,Polina,Zakharova,Production Technician I,0.03351789502667452,105309,4
+3433,Vladimir,Stepanov,IT Support,0.029191231406347398,101497,4
+1408,Nikita,Popov,Production Technician I,0.2520653102161472,88029,3
+3869,Marina,Kuznetsova,Area Sales Manager,0.035036490558063606,159092,4
+3930,Ekaterina,Novikova,Production Technician I,0.04858432121749514,125834,4
+2289,Natalia,Bogdanova,IT Support,0.12138726076392,75959,3
+1768,Sofia,Frolova,Administrative Assistant,0.04046789365932261,60703,4
+2154,Vladimir,Orlov,Production Technician I,0.009215393753418389,116384,4
+2957,Anton,Popov,IT Manager - DB,0.06873328784794014,274086,4
+2638,Grigory,Mironov,Production Technician I,0.07253432793579356,84091,3
+2765,Denis,Kudryavtsev,Production Technician I,0.027657805588104736,102724,4
+3168,Artem,Novikov,Production Technician I,0.016445829924668413,76806,4
+2349,Grigory,Rodionov,Senior BI Developer,0.13390458976730246,292716,3
+1282,Ludmila,Nikolaeva,Production Technician I,0.05775958941618033,115131,4
+3536,Victoria,Medvedeva,Director of Operations,0.05801562389260425,417707,4
+3195,Denis,Ershov,Production Technician I,0.30354085749750126,89849,3
+2383,Alina,Stepanova,Production Technician II,0.05507053399439232,141120,4
+2035,Ivan,Sidorov,Area Sales Manager,0.10688781485110956,169915,4
+1064,Victor,Semenov,Production Technician I,0.03950107122256551,91146,3
+1697,Grigory,Sidorov,Production Technician II,0.12037075544299697,105777,3
+2801,Ludmila,Morozova,Production Technician II,0.2127285477348195,119234,3
+2532,Ksenia,Medvedeva,Production Technician I,0.06327165985099568,92140,4
+1596,Elizaveta,Kuznetsova,Production Technician I,0.029566439375054418,113135,4
+3009,Timur,Kiselev,Software Engineer,0.05515422972518353,142697,4
+2631,Alina,Smirnova,Area Sales Manager,0.42092221808800984,135563,3
+3978,Anton,Rodionov,IT Manager - Support,0.17099336223961759,317687,4
+2076,Sergey,Zhukov,Area Sales Manager,0.2716045348253257,144167,3
+2852,Maxim,Stepanov,Production Technician I,0.0786183657399869,68948,4
+1538,Tatyana,Alekseeva,Network Engineer,0.12298914166177533,217938,4
+1525,Sofia,Egorova,Area Sales Manager,0.29380074152926466,167955,4
+3606,Nikolay,Andreev,Production Technician I,0.07601162157123646,86506,4
+1957,Nikita,Pavlov,Production Technician I,0.1177910469841021,86167,3
+3568,Roman,Kuznetsov,Sales Manager,0.024224795263796204,226643,4
+1248,Olga,Smirnova,Area Sales Manager,0.10649922249914856,142207,3
+2669,Vsevolod,Medvedev,IT Support,0.1363890060586595,109376,3
+1787,Egor,Semenov,Production Technician II,0.0131916997747924,142628,4
+3640,Maxim,Popov,Production Technician I,0.2039209449443492,127044,4
+2115,Svetlana,Borisova,Area Sales Manager,0.22235375807378424,183419,4
+2372,Natalia,Andreeva,Production Technician I,0.029592228615411893,97137,4
+3172,Ilya,Gusev,IT Support,0.02399924651782514,147795,4
+3362,Elena,Sorokina,Production Technician I,0.045709918621090716,88437,4
+2529,Galina,Zakharova,Production Technician II,0.029522198872661127,106100,4
+3759,Nadezhda,Kiseleva,Production Technician I,0.022761242072064578,95779,5
+2320,Anton,Vlasov,Production Technician I,0.02799164874117914,95204,4
+1303,Anton,Ivanov,Sr. Accountant,0.045876513167791025,150040,3
+3423,Mikhail,Zhukov,Production Technician I,0.06620669673113619,98079,4
+3442,Daniil,Alekseev,Production Manager,0.022079398626874382,267309,4
+2982,Galina,Kuznetsova,Production Technician I,0.47841086709815145,89136,3
+1853,Kristina,Karpova,Area Sales Manager,0.6327600580033221,181468,3
+1109,Egor,Morozov,Production Technician I,0.04324344611743309,98467,4
+1824,Daria,Makarova,Database Administrator,0.024745431045814528,240485,4
+3188,Vadim,Stepanov,IT Manager - DB,0.01870383753794974,293072,4
+3992,Kristina,Borisova,Production Technician I,0.0328697141529495,84768,4
+3637,Ksenia,Andreeva,Production Technician I,0.010255355404920351,113642,4
+3202,Denis,Smirnov,Production Technician I,0.14503199683912624,107087,4
+3585,Andrey,Zaitsev,Production Technician II,0.15098670149012972,115680,3
+1800,Elena,Sidorova,Software Engineer,0.0938229388902334,270471,4
+1134,Marina,Kolesnikova,Production Technician I,0.023874989740793988,94241,4
+2191,Yulia,Kozlova,Data Analyst,0.02252965884181156,218377,4
+2703,Lilia,Novikova,Data Analyst,0.1645618247906391,182010,4
+1686,Yuri,Ivanov,Network Engineer,0.04236390967482519,108273,3
+2214,Ivan,Vasiliev,Production Technician II,0.2253077540181672,123188,3
+1905,Yulia,Kovaleva,Senior BI Developer,0.1929273138943536,313310,4
+2284,Maxim,Orlov,Production Technician I,0.06766856047218989,94854,4
+2922,Victor,Kiselev,Database Administrator,0.04051297077629278,206394,4
+1240,Vsevolod,Vorobiev,Production Technician I,0.5678592305895483,93292,3
+2466,Polina,Baranova,Production Technician I,0.02253701096664512,123583,4
+3556,Daria,Medvedeva,Area Sales Manager,0.0858765935806192,170602,4
+1667,Nikita,Borisov,Area Sales Manager,0.05395196928660723,159844,4
+3042,Vladimir,Semenov,Production Technician I,0.10806993833828353,131260,5
+2387,Konstantin,Lebedev,Sr. Network Engineer,0.176816262013906,263320,4
+1162,Daniil,Komarov,Production Technician I,0.018765884029720903,102687,4
+1406,Mikhail,Ivanov,Area Sales Manager,0.6647911545719941,117526,3
+2364,Grigory,Zakharov,Production Technician I,0.03332562182398773,85789,4
+3972,Elizaveta,Zaitseva,Production Technician I,0.10808262753298349,100517,3
+1528,Irina,Lebedeva,Production Technician I,0.05774528418860954,97104,4
+3255,Alexander,Alekseev,Production Technician I,0.39958557934768263,89075,3
+1847,Ludmila,Vlasova,Area Sales Manager,0.2550615038184207,109519,4
+1676,Yulia,Ershova,Production Technician I,0.16365989736446396,91141,3
+1189,Irina,Kuznetsova,Production Technician I,0.059076969895232485,78413,4
+3579,Kirill,Vinogradov,Production Technician I,0.04831103519998401,86336,4
+1259,Lilia,Frolova,Production Technician I,0.1372935998451155,104560,3
+1654,Sofia,Maksimova,Production Technician I,0.10254392578631169,78401,3
+3192,Galina,Zhukova,Production Technician I,0.29681646424653096,56130,3
+2539,Victoria,Medvedeva,Area Sales Manager,0.1776838354214884,142363,4
+2256,Veronika,Egorova,Area Sales Manager,0.07208463381383472,150247,3
+2789,Daniil,Titov,Production Technician I,0.07429460567529735,99801,4
+2587,Oksana,Sidorova,Production Technician II,0.18435914438743847,80503,3
+2940,Nikolay,Zakharov,Production Technician II,0.34333843157095095,131050,3
+3470,Elizaveta,Borisova,Production Technician II,0.06958122139119162,169579,4
+3459,Olga,Kiseleva,Production Technician II,0.027739781414298833,115921,4
+2542,Irina,Stepanova,Production Technician I,0.05344514055957666,104635,4
+2743,Nikita,Kiselev,Accountant I,0.030784159719606755,59055,4
+3681,Konstantin,Borisov,Production Technician II,0.08523041093774746,135400,4
+2447,Galina,Lebedeva,Production Technician I,0.027231106790254787,85595,4
+3748,Yana,Zakharova,Software Engineer,0.04990182559863177,233328,4
+2219,Polina,Vinogradova,Production Technician II,0.08457686369522256,106855,4
+2085,Anton,Baranov,Network Engineer,0.09958386013500649,118599,4
+3056,Roman,Smirnov,Production Technician II,0.14883294110305575,118693,3
+3411,Natalia,Karpova,Sr. Network Engineer,0.11442837884397666,271261,4
+2110,Marina,Grigorieva,Production Manager,0.13793245500621398,181239,3
+1611,Vladimir,Grigoriev,Production Manager,0.5930193861992701,196444,3
+3994,Ivan,Tarasov,Production Technician II,0.044508084075251524,117778,4
+3361,Kirill,Kovalev,Production Technician II,0.032171877415154426,127690,4
+2991,Daniil,Morozov,Area Sales Manager,0.4164780083681507,129208,3
+1307,Timur,Frolov,Sr. Accountant,0.36783587407952373,163074,3
+1836,Yuri,Petrov,Production Technician I,0.05845654016045524,93256,4
+2691,Yana,Savina,Production Technician I,0.06679762606251827,119165,4
+2441,Vladimir,Suvorov,Area Sales Manager,0.13553474419241676,172538,4
+1827,Anton,Belyaev,Production Technician I,0.045145342081607004,124002,4
+2340,Valeria,Grigorieva,Production Technician I,0.0498414514620746,90599,3
+2208,Alexandra,Kiseleva,Production Technician II,0.0157285996649855,102881,4
+1923,Ksenia,Krylova,Production Technician I,0.08073841327241514,109951,4
+2875,Sofia,Alekseeva,Production Manager,0.057882665890994604,210706,3
+2316,Alexandra,Kovaleva,Production Technician II,0.2574772686454002,129272,4
+2966,Elena,Frolova,Sr. Network Engineer,0.03290828866616313,256874,4
+2021,Stanislav,Gusev,Area Sales Manager,0.14696708458753593,156020,3
+1692,Elena,Makarova,IT Manager - Support,0.12157201011628514,249714,3
+2961,Elizaveta,Zhukova,Production Technician I,0.25880672098468976,94161,4
+3698,Grigory,Suvorov,Production Technician I,0.019786959760569413,113233,4
+3504,Natalia,Kozlova,Production Technician I,0.03665790074690486,127646,4
+2226,Galina,Medvedeva,Production Technician I,0.08629062850958198,89315,4
+2230,Vera,Mikhailova,Production Technician II,0.22026145375307926,112025,3
+2649,Marina,Grigorieva,IT Support,0.19051912399918308,119583,3
+1008,Victor,Semenov,Production Technician II,0.3294967529090382,89395,3
+2342,Polina,Semenova,Network Engineer,0.02078915614318913,187402,4
+1903,Veronika,Volkova,Production Technician I,0.06610771671992452,79219,4
+3323,Anastasia,Alekseeva,Production Technician I,0.021761736445955953,106481,4
+1413,Ekaterina,Egorova,Production Manager,0.08355138972235515,201831,3
+2500,Ksenia,Mikhailova,Production Technician II,0.04606463420780671,121826,3
+1895,Valeria,Belyaeva,Network Engineer,0.025435991982484852,160143,4
+2170,Daria,Fedorova,Production Technician I,0.11781356428334733,87257,3
+3000,Yuri,Kudryavtsev,Production Technician II,0.06763137968441252,120565,3
+1604,Stanislav,Nikolaev,Production Technician I,0.018426399555697894,105136,4
+1576,Alina,Fedorova,Production Technician I,0.17427229578486095,94517,3
+1246,Konstantin,Titov,Software Engineer,0.10495764838833717,166006,3
+1843,Tatyana,Mironova,Production Technician I,0.1593665260971229,93141,3
+2348,Nikita,Titov,Production Technician I,0.04799184547652366,64231,4
+2815,Lev,Baranov,Area Sales Manager,0.31193301978400323,143576,3
+2296,Oleg,Karpov,Administrative Assistant,0.06509909871431839,70133,3
+1050,Valeria,Krylova,Administrative Assistant,0.04275581273592931,103588,4
+3339,Mikhail,Andreev,Production Technician II,0.11529906287766534,69705,3
+1346,Elena,Semenova,Production Manager,0.022415278562649636,265722,4
+3684,Ludmila,Nikitina,Production Technician I,0.04078411977534278,103969,4
+2060,Galina,Sorokina,Production Technician I,0.018385749375858615,125838,4
+2427,Ivan,Volkov,Production Technician II,0.10051522562386318,141185,4
+3211,Pavel,Sokolov,IT Support,0.0822214664767172,81584,3
+3723,Anton,Kuznetsov,Production Technician II,0.21267746090284748,123829,3
+1028,Kirill,Tarasov,Production Technician II,0.11389278674133774,136228,4
+3834,Anton,Kuzmin,Software Engineering Manager,0.07570074173612694,452552,4
+1004,Nadezhda,Sokolova,Production Technician I,0.017987535453408164,66480,4
+1706,Sergey,Sidorov,Production Technician I,0.054795603914290364,56199,4
+3185,Victor,Borisov,Production Technician I,0.07124458316048464,78647,3
+2733,Andrey,Volkov,IT Director,0.0067878025462383,563423,5
+2866,Ludmila,Nikitina,Area Sales Manager,0.31019686806063823,161784,3
+2212,Sergey,Nikolaev,Area Sales Manager,0.04595341754940008,190077,4
+1955,Oksana,Kiseleva,Production Technician I,0.11872699320939892,76642,4
+1707,Yana,Suvorova,Software Engineering Manager,0.11343865538851469,309885,3
+3030,Roman,Petrov,Production Technician I,0.026079940602444795,118705,4
+3122,Pavel,Zaitsev,Production Technician I,0.07261790226535045,86985,4
+1858,Roman,Komarov,Production Technician I,0.030573240891380755,98991,4
+1978,Tatyana,Maksimova,Production Technician II,0.30220254858981055,122459,3
+3496,Irina,Smirnova,Production Technician II,0.4916929576505142,110700,3
+2515,Tatyana,Petrova,BI Director,0.0518323790993615,399914,4
+2426,Dmitry,Stepanov,Production Technician I,0.05052527618111553,107242,4
+2014,Kristina,Tikhonova,Production Technician I,0.021297571865311334,133027,4
+3180,Maxim,Popov,Production Technician I,0.01919800179897806,85484,4
+1769,Marina,Kudryavtseva,Production Technician II,0.071243823785064,135510,4
+3287,Valeria,Nikolaeva,Production Technician I,0.09921801213338559,81977,4
+1751,Olga,Sokolova,Area Sales Manager,0.6903204347696067,178992,3
+1412,Veronika,Rodionova,Production Technician I,0.027737311698791404,113403,4
+3893,Ivan,Vlasov,Production Technician I,0.05936782817862238,72119,4
+1830,Nikolay,Belyaev,Area Sales Manager,0.03206056801326222,167391,4
+1429,Anna,Komarova,Area Sales Manager,0.18323627133560658,148290,3
+3957,Mikhail,Gusev,Area Sales Manager,0.01931671304800152,200034,4
+2363,Grigory,Vlasov,Production Technician I,0.021882177850110027,94531,4
+3084,Ksenia,Zaitseva,Area Sales Manager,0.06843485762861665,184235,4
+2009,Andrey,Tarasov,Area Sales Manager,0.03694395463370473,108779,4
+2651,Pavel,Vorobiev,Production Technician II,0.15223527729457964,99395,4
+1131,Polina,Grigorieva,Production Technician II,0.035982484548070785,147168,4
+2944,Ivan,Orlov,Production Technician I,0.05738721949505463,90608,4
+1687,Maxim,Smirnov,Production Technician II,0.019034715413271286,109381,4
+3953,Roman,Vasiliev,Production Technician I,0.08354974054735077,86801,3
+2277,Alexandra,Vasilieva,Software Engineer,0.010269798889196867,224884,4
+1271,Alexandra,Novikova,Production Technician I,0.21066487273561404,99710,4
+2188,Ivan,Gusev,Production Technician I,0.051133383977627345,78780,3
+3227,Artem,Maksimov,Production Technician I,0.11203690661701352,98444,3
+1132,Nikita,Popov,Production Technician I,0.23494243229364623,100145,3
+1557,Daria,Morozova,BI Developer,0.039077947655409076,262452,3
+1016,Svetlana,Komarova,Production Technician I,0.26235334712504693,87222,4
+1245,Olga,Smirnova,Production Technician I,0.08401690230865505,112898,3
+2880,Sofia,Nikolaeva,Area Sales Manager,0.40542170064279365,146415,4
+2723,Sergey,Maksimov,Production Technician I,0.06304262673972189,113371,4
+1299,Tatyana,Makarova,Software Engineering Manager,0.08658069125996008,287208,3
+1035,Kirill,Stepanov,Production Technician I,0.02599729290591578,91263,3
+3932,Anna,Ivanova,BI Developer,0.019766808187465557,233519,4
+3089,Irina,Kiseleva,Production Technician I,0.12196537120522248,59952,3
+3998,Vadim,Ershov,Database Administrator,0.029202465316669833,306463,4
+3629,Victoria,Kovaleva,Production Technician II,0.04013507402628261,137723,4
+1897,Yana,Mironova,Production Technician I,0.5044010423929759,94492,3
+1029,Sergey,Sidorov,Production Technician I,0.013132626778119117,111764,4
+3795,Alexander,Mikhailov,Director of Operations,0.06975835818035718,365753,4
+2134,Denis,Vlasov,Production Technician I,0.020704058353232947,120354,4
+1239,Kirill,Belyaev,Production Technician I,0.03792362012519059,77019,4
+2918,Marina,Kudryavtseva,Production Technician I,0.12714258998474895,108456,4
+2401,Yuri,Tarasov,Production Technician II,0.10015455012379662,146441,3
+3065,Ilya,Tarasov,IT Support,0.10034430939682669,117002,3
+2740,Sofia,Ershova,Production Technician II,0.3366646996664596,138738,4
+2090,Alexey,Vorobiev,Software Engineer,0.009792964745515732,241505,4
+1647,Nikita,Stepanov,Production Manager,0.048396578946986506,166975,3
+3123,Nadezhda,Vlasova,Production Technician I,0.07902384573416499,84418,4
+1626,Stanislav,Krylov,Production Technician II,0.13075336144886615,118906,3
+3032,Valeria,Ershova,Production Technician I,0.2738576409642625,86983,3
+3014,Victoria,Krylova,Production Technician I,0.5467600808918757,76710,3
+1448,Svetlana,Mikhailova,Production Technician II,0.05161245657030861,120287,4
+3528,Lev,Komarov,Area Sales Manager,0.12272495837457575,159139,3
+1095,Natalia,Ivanova,Production Technician I,0.017933399734715985,64561,4
+1464,Elizaveta,Smirnova,Production Technician II,0.20965390227070949,67323,3
+3922,Timur,Zaitsev,Production Technician I,0.1831330069773049,92703,4
+1582,Vadim,Suvorov,Production Technician II,0.49367676401310434,121428,3
+1660,Elizaveta,Fedorova,Production Technician I,0.05099615795242597,105881,4
+2679,Egor,Egorov,Area Sales Manager,0.12542621599209608,183739,4
+1570,Mikhail,Petrov,Production Technician II,0.11199514212686129,114778,4
+2553,Alina,Ivanova,IT Manager - DB,0.07002492979012695,387423,4
+1712,Daria,Nikolaeva,IT Support,0.4771668828616315,113104,3
+2282,Ludmila,Nikitina,Production Technician I,0.03402696087145634,129182,4
+1708,Alexander,Kovalev,Director of Operations,0.016945095260017244,356243,4
+3247,Ksenia,Sokolova,Administrative Assistant,0.04975645527542282,95521,4
+2006,Kirill,Novikov,Production Technician I,0.10262627361947654,102233,4
+2097,Nikita,Mironov,Accountant I,0.37388319864676534,100094,4
+2576,Alina,Kiseleva,Production Technician II,0.07143941453051618,115397,3
+2984,Lev,Baranov,Production Technician II,0.019494122683131006,105579,4
+1779,Egor,Zhukov,Production Technician I,0.0701104557442089,95877,4
+3086,Yuri,Kozlov,Production Technician II,0.13362090387483633,125778,3
+3383,Sergey,Petrov,Production Technician I,0.07130453727970805,82891,4
+2956,Egor,Zhukov,Production Technician I,0.011628501245605818,52460,4
+2355,Ivan,Ivanov,IT Manager - Support,0.4377404309341341,201778,2
+3699,Vladimir,Sokolov,Production Technician I,0.06493507909584197,82285,4
+3651,Ivan,Sorokin,Production Technician I,0.37271785876066327,101575,4
+1953,Timur,Vorobiev,Production Technician II,0.05834172258604742,105489,3
+3303,Ivan,Rodionov,Production Technician I,0.04600864043090185,79616,4
+2948,Polina,Vlasova,Production Technician I,0.5965759058999304,87681,3
+1982,Tatyana,Sorokina,Production Technician I,0.01921898560724729,106667,5
+1043,Elena,Kudryavtseva,Production Technician I,0.14791104439768374,98693,4
+2968,Vsevolod,Kuznetsov,Area Sales Manager,0.09434564209664065,160239,4
+1758,Mikhail,Andreev,Area Sales Manager,0.018487159269785138,238581,4
+2380,Irina,Semenova,Production Technician I,0.09886336184018141,110720,4
+3171,Ivan,Maksimov,Production Technician I,0.01985371973148664,106543,5
+3069,Ilya,Zhukov,Area Sales Manager,0.25225935765921476,159111,4
+2506,Vladimir,Kuzmin,Production Technician I,0.025276577355153,62567,4
+1099,Veronika,Bogdanova,Production Technician I,0.018931096876786013,59859,5
+2450,Victor,Fedorov,Production Manager,0.03953653640813794,195576,4
+1237,Sofia,Sidorova,Data Analyst,0.01945746468683225,169947,4
+3404,Nikita,Semenov,Production Technician I,0.11634777867126585,89756,3
+1526,Natalia,Karpova,Production Technician II,0.3472157438116476,129945,3
+1996,Vera,Kozlova,Software Engineering Manager,0.018394313424810897,434840,4
+1068,Sergey,Sorokin,Production Technician I,0.08400649680384807,112707,4
+1558,Kristina,Baranova,Area Sales Manager,0.12245078581462061,161899,4
+1817,Anton,Alekseev,Area Sales Manager,0.025407912691489783,158507,4
+3308,Victor,Fedorov,Production Technician I,0.18269960103073543,89887,3
+2702,Lev,Baranov,Production Technician I,0.018981256110046973,99602,5
+1728,Ludmila,Kolesnikova,Area Sales Manager,0.036862002453623845,152964,4
+2771,Victor,Popov,Production Technician I,0.0851158324206782,105599,3
+3138,Nikita,Maksimov,Network Engineer,0.23186336582107023,215665,4
+3679,Lev,Fedorov,Production Technician II,0.029088239779308536,119294,4
+3852,Artem,Krylov,Production Technician I,0.027289001138879932,95147,4
+2070,Svetlana,Kiseleva,Production Technician I,0.05174691723600382,81038,3
+3733,Daria,Ershova,IT Director,0.17873506517179524,398455,3
+3907,Irina,Borisova,Sr. Network Engineer,0.05173946847712046,262388,4
+3715,Oleg,Stepanov,Production Technician I,0.052514963957527826,92002,4
+3680,Yulia,Rodionova,Director of Sales,0.013588107510818195,338877,4
+3805,Marina,Vlasova,Production Technician I,0.41451952104324424,109627,3
+2632,Kirill,Belov,Production Technician II,0.08536370614119201,82614,4
+1875,Vera,Zakharova,Production Technician I,0.041525593775029235,91575,4
+3937,Yulia,Suvorova,Production Technician I,0.029326888044860847,109361,4
+1622,Kristina,Guseva,Production Technician II,0.037375714192100465,126535,3
+3147,Denis,Kuzmin,Production Technician II,0.48634589741966333,114832,3
+3393,Natalia,Suvorova,Shared Services Manager,0.023774874907029706,175772,4
+2048,Kristina,Tarasova,Production Technician I,0.021707131374236542,83030,4
+2275,Victor,Egorov,Administrative Assistant,0.01650113223782044,111699,5
+3298,Andrey,Belyaev,Production Technician I,0.040170638536582225,105204,4
+2079,Elena,Morozova,Production Technician I,0.2509616487827693,83815,3
+1173,Daniil,Tikhonov,Production Technician I,0.0968778624513906,92302,3
+3196,Anton,Smirnov,Production Technician II,0.3175789734532009,125168,4
+1291,Valeria,Stepanova,Production Technician I,0.14282855701720465,107636,4
+3063,Elizaveta,Mikhailova,Area Sales Manager,0.22868470137483393,159962,3
+3448,Elizaveta,Vasilieva,Production Manager,0.02123396132223196,247061,4
+2942,Olga,Ershova,Production Technician I,0.0566043381853845,90935,4
+2390,Alexander,Ivanov,Production Technician I,0.01050494912682282,122844,5
+3884,Yulia,Ivanova,Production Technician I,0.08517201973623999,104278,4
+2759,Victor,Zakharov,Production Technician I,0.1850071579543923,73103,3
+3745,Alina,Smirnova,Sales Manager,0.05202404128688216,196856,4
+3232,Vadim,Semenov,Production Manager,0.061152410480550784,237633,4
+2676,Sergey,Titov,Production Technician I,0.1378815975258366,43011,3
+3954,Ekaterina,Kudryavtseva,IT Support,0.24271927770296814,81594,3
+3364,Svetlana,Sidorova,Production Technician I,0.008859128983051178,110341,4
+1220,Sofia,Komarova,Production Technician II,0.2546908852363764,159999,3
+3746,Yana,Sidorova,Software Engineer,0.25781107509355017,257854,4
+3874,Ksenia,Zaitseva,Senior BI Developer,0.3215979805651123,233744,3
+1814,Nikita,Bogdanov,Production Technician II,0.030514768795567443,131468,3
+1536,Alexey,Orlov,Accountant I,0.05045404864061605,139525,4
+1729,Dmitry,Kuznetsov,Production Technician I,0.028209250522788998,106533,4
+2959,Mikhail,Kiselev,Production Technician I,0.26103029995574595,100016,3
+2233,Oksana,Kuznetsova,Sr. Network Engineer,0.048567397871698864,258563,4
+1674,Pavel,Vasiliev,Production Technician II,0.05494604336885175,132180,4
+2608,Vera,Belova,Production Technician II,0.3658600774574145,150866,3
+3160,Kirill,Morozov,Production Technician I,0.06489592840901169,112536,4
+3892,Alexandra,Vinogradova,Area Sales Manager,0.47978963837949484,165546,4
+3144,Lev,Pavlov,Area Sales Manager,0.31908959596025316,122552,3
+1944,Vsevolod,Vlasov,Production Technician I,0.020358560167323483,110066,4
+3619,Polina,Mikhailova,Administrative Assistant,0.048375797115012754,96781,4
+2177,Marina,Nikolaeva,Production Technician I,0.0352869578207419,89844,4
+2264,Elena,Lebedeva,Production Technician I,0.027607247219431842,117481,4
+1315,Vladimir,Kuznetsov,Production Technician I,0.07382085119098306,112616,4
+1527,Svetlana,Zhukova,Shared Services Manager,0.08880299860869251,213701,4
+1638,Daria,Mironova,Software Engineer,0.4558555580208169,222871,3
+1289,Grigory,Mironov,Production Technician I,0.6098169415772141,90928,3
+1352,Pavel,Krylov,Production Technician I,0.010010129103135352,128763,4
+1522,Olga,Nikitina,Production Technician I,0.2421035588072803,124848,3
+3462,Maxim,Grigoriev,IT Support,0.04702247823383226,157155,3
+1966,Alina,Karpova,Production Technician I,0.01856853986262106,95287,4
+3718,Vera,Kuznetsova,Area Sales Manager,0.05091273037139354,176295,3
+2266,Lev,Fedorov,Production Technician I,0.017403793412135406,130242,4
+2877,Valeria,Morozova,Production Technician II,0.22017989980104943,125048,3
+1544,Alina,Kozlova,Production Technician I,0.3213909872456096,93314,3
+1128,Dmitry,Vorobiev,Production Manager,0.12821587732474793,226342,4
+1579,Veronika,Belova,Production Technician I,0.2769441332153996,121022,4
+2654,Galina,Makarova,Production Technician I,0.01901447198567481,143366,4
+1212,Polina,Belova,Production Technician I,0.05115987711026783,102601,4
+2122,Yulia,Novikova,Production Technician I,0.18127928652084288,86783,4
+2236,Olga,Novikova,Sales Manager,0.1852883541498607,220358,3
+2584,Oksana,Savina,Production Technician I,0.11893811992649564,101443,3
+2835,Nikolay,Vlasov,Production Technician I,0.0335208750151716,112469,4
+2847,Lev,Vlasov,Production Technician I,0.025853257182294684,96987,4
+3261,Oksana,Kiseleva,Director of Sales,0.44728560341663,299021,3
+2751,Galina,Baranova,Production Technician I,0.0749985532988799,99417,4
+3910,Alexey,Krylov,Production Technician I,0.07304454283732872,126812,4
+1065,Valeria,Bogdanova,Production Technician II,0.019627664107859648,147093,4
+3987,Konstantin,Titov,Production Technician I,0.039113673360730974,91695,4
+2607,Victor,Sokolov,Director of Operations,0.16695577483781418,490605,4
+1244,Kristina,Suvorova,Production Technician II,0.13834737359063903,124540,4
+1467,Svetlana,Karpova,Production Technician I,0.5269194125433304,88049,3
+3753,Oleg,Stepanov,Production Technician I,0.033039255459686584,86086,3
+1378,Egor,Smirnov,Production Technician I,0.08304760812524035,112153,4
+1367,Yana,Zhukova,Software Engineer,0.1289387760354081,212365,3
+2581,Tatyana,Karpova,Production Technician I,0.1612774656759407,111365,4
+1394,Anna,Komarova,BI Developer,0.07663836167675295,192060,4
+3927,Stanislav,Zaitsev,Production Technician II,0.04926825251255629,133653,4
+2209,Nikita,Maksimov,Production Technician I,0.14688712967242798,84917,3
+3850,Egor,Novikov,Production Technician I,0.11658763311357018,110510,4
+3173,Oksana,Tarasova,IT Support,0.049581181684456056,135886,4
+3894,Elizaveta,Kuznetsova,Production Technician II,0.04280315418965813,170528,4
+2171,Vsevolod,Volkov,Production Technician I,0.02384468524280899,95407,4
+3860,Vera,Kiseleva,Production Technician II,0.05670696141947785,117761,4
+1228,Sofia,Belyaeva,Production Technician I,0.5031668790657748,83659,3
+3814,Lilia,Smirnova,Production Technician I,0.14044069539608214,85592,3
+2895,Alexandra,Andreeva,IT Manager - Infra,0.029045817088547348,352555,4
+2865,Nadezhda,Sokolova,Principal Data Architect,0.005056394901734572,655351,5
+3350,Lilia,Grigorieva,Production Technician I,0.014259058778335037,114480,4
+2797,Nikolay,Tikhonov,Accountant I,0.10447250138532028,96824,4
+3246,Daria,Zaitseva,Area Sales Manager,0.5794822050109771,156684,3
+3050,Polina,Kudryavtseva,Area Sales Manager,0.5265196392665563,163263,3
+3403,Victoria,Semenova,Production Technician I,0.16531128373158158,93591,4
+2459,Oksana,Smirnova,IT Support,0.005518807808148638,133377,4
+1263,Victor,Krylov,Production Technician I,0.46061117303576227,90649,3
+3449,Olga,Vasilieva,Production Manager,0.06786421300975234,188513,4
+3826,Maria,Popova,Production Technician I,0.02458540201091729,106582,4
+2986,Yuri,Kudryavtsev,Production Technician I,0.01768731667179073,54066,4
+1156,Ekaterina,Popova,Production Technician I,0.06598751268357475,106978,3
+1113,Oksana,Morozova,Production Technician I,0.07249547345512569,81267,4
+2022,Sergey,Kozlov,Production Technician II,0.2529286229011213,118205,4
+2748,Andrey,Maksimov,Production Technician I,0.014133322264911322,114132,4
+3767,Andrey,Semenov,Production Technician I,0.08656974190293984,115850,4
+1096,Daria,Sidorova,Network Engineer,0.03443336454795516,216619,4
+2572,Daria,Baranova,Sr. Accountant,0.06635682950957644,173151,3
+2616,Kristina,Bogdanova,IT Manager - Infra,0.03637242785847632,244436,3
+1265,Lev,Savin,Production Technician II,0.11160924441064408,127783,4
+2735,Pavel,Nikitin,Production Technician I,0.25248109739669655,102696,4
+2397,Polina,Kiseleva,Production Technician I,0.03116996098150153,83731,4
+3312,Egor,Kovalev,Production Technician II,0.028786132501180853,105225,4
+2469,Denis,Vorobiev,Sr. Network Engineer,0.07416879732323406,224194,4
+1865,Pavel,Kuznetsov,Production Technician II,0.04041246532286674,143215,3
+2056,Grigory,Kuznetsov,Sales Manager,0.0568007272334507,232400,4
+3145,Vladimir,Andreev,IT Support,0.10400766342210743,116756,3
+3283,Lev,Volkov,Production Technician I,0.07100394065858603,112936,4
+1218,Kirill,Vinogradov,Software Engineer,0.17077822332960135,206043,4
+1486,Vladimir,Komarov,Sr. Network Engineer,0.08491767949711852,244546,4
+3589,Lev,Fedorov,Production Technician I,0.3414396865081927,95141,3
+1067,Denis,Baranov,Director of Sales,0.04594753034022156,451861,4
+2706,Egor,Vlasov,Director of Sales,0.06417616889119146,330254,3
+1725,Olga,Borisova,Production Manager,0.11098539165474831,185215,3
+3079,Ilya,Morozov,Sales Manager,0.043968089961682916,237100,4
+1709,Stanislav,Mikhailov,Production Technician II,0.1902636752418868,100593,4
+1071,Sofia,Pavlova,Production Technician II,0.017061684166875493,146439,4
+1179,Elena,Alekseeva,Production Manager,0.5915750574067589,222422,3
+1443,Ksenia,Ershova,Production Technician I,0.03760787991078694,78882,4
+2978,Nikolay,Gusev,Production Technician I,0.02732015676285801,104964,4
+2867,Ksenia,Krylova,Software Engineer,0.016947280343103215,325753,5
+2776,Vladimir,Krylov,Production Manager,0.047040035041286773,240815,4
+1731,Vadim,Zakharov,Software Engineer,0.013538971531041577,307794,4
+1390,Vadim,Volkov,Production Technician I,0.07241177616186155,51189,3
+1458,Oleg,Vinogradov,Production Technician I,0.015615492780161631,68550,4
+3414,Vsevolod,Makarov,Production Technician I,0.2519038490608658,87458,4
+3189,Vera,Nikolaeva,Production Technician I,0.16430675671175857,98566,4
+1402,Vera,Kiseleva,Production Technician I,0.10821127318498204,92285,3
+2303,Ilya,Kovalev,Production Technician I,0.07885768705345553,110753,4
+1590,Roman,Gusev,Production Technician II,0.10257879222949434,113400,4
+3436,Ilya,Tikhonov,Network Engineer,0.04034900572413384,185076,4
+1906,Yuri,Popov,Production Technician I,0.046936789306152256,106727,4
+3783,Marina,Kozlova,Production Technician I,0.02027109112743014,105799,4
+1177,Mikhail,Orlov,Production Technician II,0.0079793425131631,149538,4
+2139,Victor,Titov,Production Technician I,0.27604527692503417,85704,4
+3632,Ivan,Borisov,Production Technician II,0.07065157090689918,103539,3
+3295,Dmitry,Novikov,IT Director,0.17299975223375755,535411,4
+3867,Natalia,Guseva,Production Technician I,0.05755524017657337,92927,3
+1184,Marina,Orlova,Production Technician I,0.030197035345814575,55531,4
+3453,Daniil,Komarov,Production Technician II,0.049376779756042294,75375,4
+2928,Artem,Savin,Production Technician II,0.03623523162736616,155941,4
+3337,Irina,Mikhailova,Area Sales Manager,0.024364571893319333,149126,4
+2462,Nikita,Kuzmin,Area Sales Manager,0.15679660003271323,129306,3
+1946,Alexey,Smirnov,Production Technician I,0.015627821230155974,76178,4
+1445,Olga,Belova,Production Technician I,0.02859484757426668,82482,4
+2032,Irina,Vinogradova,Production Technician I,0.32153232186908465,108022,4
+2211,Stanislav,Morozov,Production Technician I,0.01438899990594274,82625,4
+3902,Kirill,Pavlov,Accountant I,0.05046017228230927,117452,4
+1577,Oksana,Sorokina,Accountant I,0.39621560371142434,121136,3
+1880,Victor,Belyaev,Production Technician II,0.6092437253314752,77984,3
+3752,Andrey,Egorov,Production Technician II,0.037628676796658586,122624,3
+1924,Vsevolod,Vlasov,Production Technician I,0.034422564268176074,84849,4
+3229,Tatyana,Baranova,Principal Data Architect,0.022540327532622084,444643,4
+1442,Victoria,Zaitseva,Production Technician II,0.08582297281962765,113338,4
+1764,Denis,Petrov,Production Technician II,0.0936443525348717,122015,3
+2958,Yuri,Alekseev,Production Technician I,0.17851877598617877,89959,3
+2058,Oksana,Vinogradova,Production Technician I,0.017510316499672388,110802,4
+1480,Alina,Frolova,Production Technician I,0.014899936525236843,127314,5
+1186,Timur,Kozlov,Database Administrator,0.22020701333854106,281414,4
+2132,Anastasia,Vorobieva,Production Technician I,0.09895624465455273,93123,3
+1070,Daniil,Kuzmin,Area Sales Manager,0.41072215287825364,123617,3
+3400,Kristina,Sokolova,Area Sales Manager,0.21447886501117586,157856,3
+3324,Yuri,Makarov,Accountant I,0.07955242786221513,138425,4
+2842,Sofia,Kuznetsova,IT Support,0.057315995162844253,125954,4
+3604,Oksana,Kuznetsova,Production Technician I,0.02770872828752192,78158,4
+1994,Kirill,Zaitsev,Production Technician II,0.01380683404917306,125610,4
+2981,Sofia,Suvorova,Production Technician I,0.3085619992005234,55298,3
+3099,Denis,Kolesnikov,Production Technician I,0.03490701235247516,116574,4
+2344,Alexander,Smirnov,Data Analyst,0.035412641190004354,230615,3
+3526,Stanislav,Orlov,Production Technician I,0.02778451331375368,81664,3
+2420,Yana,Tarasova,Production Technician I,0.2722548950782425,95524,4
+2850,Kirill,Vorobiev,BI Developer,0.3564363925757854,217341,3
+3641,Lilia,Novikova,Production Technician I,0.19103792519777502,97575,3
+3747,Alexey,Nikolaev,Production Technician I,0.009343947292421773,113894,4
+2626,Marina,Semenova,Production Technician I,0.1898418523025778,89596,3
+3601,Irina,Ivanova,Production Technician II,0.11120742628442785,138372,3
+3371,Galina,Rodionova,Area Sales Manager,0.47451550334252357,177450,3
+2798,Natalia,Suvorova,Area Sales Manager,0.07110624960471566,169441,4
+3575,Olga,Kudryavtseva,Area Sales Manager,0.08800487229451466,114239,4
+1182,Sergey,Semenov,Production Technician II,0.0761785227553074,111296,4
+3952,Alexandra,Fedorova,Production Technician I,0.040166467971989625,66474,4
+3378,Konstantin,Kuzmin,Production Technician I,0.018378262865937543,97487,4
+1190,Lev,Kiselev,Production Technician I,0.032087409111614944,104706,4
+3467,Anton,Makarov,Production Technician I,0.12013934177299124,96031,4
+3113,Victor,Kolesnikov,Area Sales Manager,0.5876702111694411,148826,3
+1452,Vsevolod,Egorov,Software Engineer,0.10079513526467747,218436,4
+1191,Grigory,Savin,Production Technician I,0.1452252399428438,113828,3
+1898,Dmitry,Kuzmin,Production Technician I,0.04148411643798023,90690,4
+3486,Olga,Stepanova,Data Analyst,0.0516656147052652,181928,3
+3022,Pavel,Belov,Production Technician I,0.1272419720138797,85212,4
+3182,Andrey,Vorobiev,Production Technician I,0.023675613527769857,112281,4
+3345,Vladimir,Tarasov,Production Technician I,0.02311891159230141,89327,4
+1672,Kirill,Tikhonov,Area Sales Manager,0.021110042628402034,135803,4
+3040,Roman,Stepanov,Network Engineer,0.03918919814382438,188814,4
+2534,Nikolay,Vlasov,Production Technician I,0.024191174148696575,99306,4
+3029,Denis,Ershov,Director of Operations,0.03542046532579471,384977,4
+3483,Timur,Kuzmin,Production Technician I,0.04287368283795493,100597,4
+2135,Mikhail,Vorobiev,Production Technician I,0.025769855603416367,94941,4
+3218,Tatyana,Maksimova,Accountant I,0.04420747350298354,104209,4
+1114,Vera,Smirnova,Area Sales Manager,0.18545820338109675,192565,3
+2196,Olga,Titova,Production Manager,0.08890379688856166,209244,3
+3471,Vera,Nikitina,Production Technician I,0.11846509851773324,86939,3
+3152,Vladimir,Tikhonov,Software Engineer,0.31049564695211046,228781,3
+2080,Ludmila,Savina,Sr. Network Engineer,0.1020233508852655,239517,4
+1261,Elena,Kiseleva,Database Administrator,0.2920027660442952,192570,3
+3548,Oleg,Ershov,Production Technician I,0.05604788239647843,87475,4
+1789,Galina,Makarova,Production Technician I,0.22356163257557085,106703,3
+1288,Vsevolod,Vasiliev,Production Technician I,0.04266607853396759,87334,4
+3755,Alina,Makarova,Production Technician I,0.2785979629862422,90151,3
+3552,Daniil,Kuznetsov,Area Sales Manager,0.1034581619891846,220105,4
+3482,Polina,Bogdanova,Production Technician II,0.0560861643349446,132317,3
+1551,Pavel,Volkov,Production Technician I,0.24851725066601438,88963,4
+3301,Dmitry,Kolesnikov,Production Technician I,0.025105081565559902,124503,4
+2526,Vera,Baranova,Production Technician I,0.19195879377720265,122270,3
+2156,Kristina,Pavlova,Senior BI Developer,0.06294028241309925,362699,3
+1277,Vera,Kuzmina,Sales Manager,0.019370759010802336,244672,4
+2440,Oleg,Orlov,Production Technician II,0.0048315683309644855,142518,4
+1234,Denis,Vinogradov,Production Technician I,0.5193373160363018,103566,3
+1086,Svetlana,Ershova,Production Technician II,0.5016356884397181,117662,3
+1215,Irina,Andreeva,Production Technician I,0.4832432591073552,73361,3
+2840,Artem,Egorov,Production Technician I,0.2471279031725282,109393,3
+2490,Vladimir,Volkov,Production Technician I,0.03222550315687186,93246,4
+1054,Yuri,Frolov,Software Engineer,0.13608444684924842,277458,3
+1811,Svetlana,Vasilieva,Production Technician I,0.02710019772881592,100919,4
+1476,Mikhail,Komarov,Network Engineer,0.024712945722570344,190651,4
+3142,Daniil,Zhukov,Production Technician I,0.0892642989981697,104831,3
+3317,Galina,Kiseleva,Production Technician II,0.12699531050285415,122682,3
+2899,Ekaterina,Sokolova,Production Technician I,0.13668535733482556,145978,4
+2046,Valeria,Ivanova,Area Sales Manager,0.02787733211951129,128802,4
+1313,Oleg,Karpov,Production Technician I,0.037145847625692535,98866,4
+1648,Ilya,Vasiliev,Production Technician I,0.027729423222191213,60141,3
+1032,Elizaveta,Kudryavtseva,Production Technician I,0.05367055812714112,87048,3
+2404,Veronika,Stepanova,Production Technician I,0.40032736932234286,82238,3
+2329,Oksana,Sorokina,Software Engineer,0.22690590087429854,235517,3
+1507,Alexey,Orlov,Database Administrator,0.026829173450663477,278541,4
+2810,Vladimir,Vinogradov,Production Technician I,0.05496662679701435,99974,4
+1856,Irina,Ivanova,Area Sales Manager,0.03797080642450545,162743,4
+3503,Valeria,Vlasova,Production Manager,0.04820963413026427,272827,4
+2108,Konstantin,Zakharov,Production Technician I,0.021886888568901825,80840,4
+3128,Galina,Savina,Production Technician I,0.06823514181195563,48391,3
+2379,Polina,Baranova,Production Technician I,0.04115512925114458,75357,3
+3098,Veronika,Suvorova,Production Technician II,0.04548009272349273,141258,4
+3794,Natalia,Novikova,Production Technician II,0.14256796977303288,129298,3
+3716,Nikolay,Orlov,Production Manager,0.258511413322261,249251,4
+3913,Vera,Savina,Production Technician I,0.019146110289028885,97802,4
+2288,Sergey,Medvedev,Production Technician II,0.04572461577629309,155601,4
+1710,Maria,Frolova,Production Technician I,0.32572235094650576,93142,3
+3143,Natalia,Kuzmina,Sr. Network Engineer,0.018776893142209494,272420,4
+3367,Elena,Zhukova,Production Technician I,0.3806969572574976,104366,4
+1172,Pavel,Borisov,BI Director,0.05036687978535611,452980,4
+2223,Maxim,Mikhailov,Area Sales Manager,0.16884857107792053,156399,4
+2646,Ilya,Nikitin,Network Engineer,0.19898072028118516,146905,3
+3033,Victor,Ershov,Production Technician I,0.0622225663772569,69861,4
+3037,Vadim,Stepanov,Production Technician I,0.07328669310442848,89985,4
+3664,Svetlana,Nikitina,Area Sales Manager,0.027648361708946873,176391,4
+3821,Lev,Frolov,Production Technician I,0.068225523618169,80977,4
+1195,Dmitry,Belyaev,Production Technician I,0.015060283966664013,85838,4
+2370,Ekaterina,Orlova,Production Technician I,0.10450036200208869,85070,3
+2668,Kirill,Vasiliev,Area Sales Manager,0.14105209317567294,172981,4
+2992,Egor,Egorov,Production Technician II,0.018663835605483264,132117,4
+3251,Alexey,Mikhailov,Production Technician I,0.03618886675543939,114104,4
+2238,Alexander,Vasiliev,Production Technician I,0.010392028143728723,104664,4
+1871,Kirill,Sorokin,Production Technician I,0.05540497178485897,81569,3
+2094,Yuri,Vinogradov,Production Technician I,0.2311243557000425,45835,4
+2989,Vadim,Maksimov,Production Technician II,0.040233740074925105,134706,4
+1330,Artem,Tikhonov,Production Technician II,0.08327393851480326,181499,4
+2403,Vladimir,Kuznetsov,Production Technician I,0.01496230880899917,130352,5
+3114,Daniil,Makarov,Production Technician I,0.07846020548456421,82151,3
+3722,Galina,Zhukova,BI Developer,0.021865575977861085,192355,4
+1320,Ludmila,Maksimova,Production Technician II,0.02557880115757629,135257,3
+1287,Galina,Zhukova,Production Technician II,0.06756665730448695,140407,4
+2437,Kirill,Grigoriev,Production Technician I,0.015621380110909472,135510,4
+1679,Natalia,Kiseleva,Production Technician I,0.03285360483694809,102157,3
+2860,Ksenia,Volkova,Network Engineer,0.04225882504037118,166600,3
+3890,Lev,Petrov,Area Sales Manager,0.13010710929988148,154528,4
+2268,Yana,Sokolova,Production Technician II,0.07697771696987779,152108,4
+1535,Ivan,Sokolov,Production Technician I,0.09115225616923983,98403,3
+2805,Mikhail,Borisov,Production Manager,0.05121426239362221,241669,4
+1074,Svetlana,Tarasova,Database Administrator,0.025868188447563105,228897,4
+1147,Yulia,Vasilieva,Production Technician I,0.017142165514669842,123047,4
+1124,Anton,Krylov,Area Sales Manager,0.014942934090967981,197572,5
+2095,Artem,Ivanov,Production Technician II,0.2965362529070703,134362,3
+3141,Irina,Nikolaeva,Production Technician II,0.013836323120057835,123701,3
+3279,Vladimir,Mironov,Area Sales Manager,0.03249439797882148,176730,4
+1734,Kirill,Vasiliev,Production Technician I,0.14757109807065497,137392,4
+1509,Victoria,Stepanova,Production Technician I,0.20444125824079132,95858,4
+2910,Nikita,Volkov,Production Technician I,0.029451924561635073,89167,4
+3635,Vladimir,Kolesnikov,BI Developer,0.14180126329829432,275483,4
+2548,Anna,Nikolaeva,Production Technician I,0.18228647980030244,91486,3
+1314,Sergey,Kuzmin,Production Technician I,0.0357015882937366,113709,4
+1165,Stanislav,Vorobiev,Production Technician II,0.4046767490294498,113802,3
+2994,Ivan,Borisov,Production Technician II,0.05618342380695543,123794,4
+3553,Nadezhda,Grigorieva,Production Technician I,0.03650979837801439,60130,4
+1087,Elena,Savina,Production Technician II,0.24699690397881016,114241,3
+2361,Dmitry,Gusev,Production Technician II,0.06515446661415819,125796,4
+2920,Alexey,Zakharov,IT Director,0.24306069091148244,371586,3
+3738,Nikolay,Komarov,Production Technician II,0.10663680081848415,123562,4
+3055,Vladimir,Krylov,Production Technician II,0.0772519852934577,102019,4
+2929,Yuri,Makarov,Administrative Assistant,0.04453773899963393,90611,4
+1449,Oksana,Kiseleva,Production Technician II,0.017546571023065834,107286,4
+1628,Vsevolod,Kuzmin,Production Technician I,0.0670978114340326,96388,3
+1339,Timur,Mikhailov,Area Sales Manager,0.03948206654645048,162665,4
+3338,Daria,Belyaeva,Production Technician II,0.05332232051472037,158727,4
+3520,Natalia,Vorobieva,Production Technician I,0.3456964373660781,68410,4
+3016,Andrey,Alekseev,IT Support,0.2693190329031218,121622,4
+1682,Ilya,Volkov,Data Analyst,0.02645083306423804,182886,4
+3111,Sergey,Kolesnikov,Senior BI Developer,0.03555828093608041,297410,3
+1601,Alexey,Titov,Administrative Assistant,0.048471640466314865,97046,4
+3225,Ilya,Ershov,Area Sales Manager,0.4393480980077594,170935,3
+1572,Sofia,Borisova,Production Technician I,0.12708862119743922,103939,4
+3468,Ksenia,Sidorova,Production Technician I,0.0734445271459315,126101,4
+2180,Egor,Pavlov,Production Technician I,0.52154272359691,96987,3
+3271,Natalia,Semenova,Production Technician I,0.03806983744566722,89205,4
+3263,Victoria,Ershova,Area Sales Manager,0.09557700801539945,173839,4
+2528,Yuri,Vlasov,Production Technician I,0.23676198847279772,82594,4
+2511,Alexey,Petrov,Production Technician II,0.17502502282417656,121875,4
+2694,Elizaveta,Mironova,Production Technician I,0.06722643863091969,81554,3
+1300,Anastasia,Mironova,Network Engineer,0.04593126953519593,201555,4
+2909,Alina,Novikova,Production Technician I,0.5375634814240227,88687,3
+1867,Tatyana,Nikolaeva,Production Technician II,0.05758717634901981,133602,4
+1471,Dmitry,Alekseev,Area Sales Manager,0.043598986229972915,184176,4

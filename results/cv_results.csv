@@ -1,0 +1,18 @@
+﻿task,model,mode,params,metric,cv_mean,cv_sd
+Attrition,Logistic L2,прямая,0.1,AP,0.4736641418919996,0.09548979915967021
+Attrition,Logistic L2,каскад,0.1,AP,0.4840974702901894,0.09689494438264107
+Attrition,Logistic L2,прямая,1,AP,0.4760153209653858,0.08559526858291724
+Attrition,Logistic L2,каскад,1,AP,0.4772582735456461,0.08649812349294836
+Attrition,Logistic L2,прямая,10,AP,0.4544755644446149,0.07753124347868996
+Attrition,Logistic L2,каскад,10,AP,0.45251468854373594,0.07816292844353095
+Attrition,HistGradientBoosting,прямая,7,AP,0.4640315183123443,0.07053858952197628
+Attrition,HistGradientBoosting,каскад,7,AP,0.45999598076791254,0.06873731039821533
+Attrition,HistGradientBoosting,прямая,15,AP,0.4420408351114422,0.05760777195074768
+Attrition,HistGradientBoosting,каскад,15,AP,0.4254702802029412,0.052605613601023817
+Satisfaction Score,Ordinal Logistic,прямая,,MAE_points,0.5385714285714285,0.02422962711087344
+Satisfaction Score,Ordinal Logistic,с прогнозом зарплаты,,MAE_points,0.5385714285714285,0.02422962711087344
+Satisfaction Score,HistGradientBoosting,прямая,,MAE_points,0.549047619047619,0.024378906164133737
+Satisfaction Score,HistGradientBoosting,с прогнозом зарплаты,,MAE_points,0.549047619047619,0.024378906164133737
+DesiredSalary,RidgeCV,,,MAE_RUB,8048.345471295882,384.26470657472754
+DesiredSalary,Медианное отношение,,,MAE_RUB,8520.845424602001,590.5656182214094
+DesiredSalary,MLP,отношение зарплат,"{'estimator__model__hidden_layer_sizes': (16,)}",MAE_RUB,10494.215639172206,726.4229200927851

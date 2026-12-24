@@ -1,0 +1,12 @@
+﻿check,count
+Rows,3000
+Columns,45
+Full duplicates,0
+Duplicate EmpID,0
+Non-positive Salary,0
+Non-positive MarketSalary,0
+Negative MonthlyBonus,0
+Application after start,0
+Training date before start,0
+Survey after exit,0
+Attrition / ExitDate mismatches,0

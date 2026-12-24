@@ -1,0 +1,13 @@
+﻿task,feature,columns
+Attrition,Rec_Education Level,Rec_Education Level_Bachelor's Degree | Rec_Education Level_High School | Rec_Education Level_Master's Degree | Rec_Education Level_PhD
+Attrition,Performance Score,Performance Score_Exceeds | Performance Score_Fully Meets | Performance Score_Needs Improvement | Performance Score_PIP
+Attrition,Engagement Score,Engagement Score_1 | Engagement Score_2 | Engagement Score_3 | Engagement Score_4 | Engagement Score_5
+Attrition,Work-Life Balance Score,Work-Life Balance Score_1 | Work-Life Balance Score_2 | Work-Life Balance Score_3 | Work-Life Balance Score_4 | Work-Life Balance Score_5
+DesiredSalary,Rec_Education Level,Rec_Education Level_Bachelor's Degree | Rec_Education Level_High School | Rec_Education Level_Master's Degree | Rec_Education Level_PhD
+DesiredSalary,Performance Score,Performance Score_Exceeds | Performance Score_Fully Meets | Performance Score_Needs Improvement | Performance Score_PIP
+DesiredSalary,Engagement Score,Engagement Score_1 | Engagement Score_2 | Engagement Score_3 | Engagement Score_4 | Engagement Score_5
+DesiredSalary,Work-Life Balance Score,Work-Life Balance Score_1 | Work-Life Balance Score_2 | Work-Life Balance Score_3 | Work-Life Balance Score_4 | Work-Life Balance Score_5
+Satisfaction Score,Rec_Education Level,Rec_Education Level_Bachelor's Degree | Rec_Education Level_High School | Rec_Education Level_Master's Degree | Rec_Education Level_PhD
+Satisfaction Score,Performance Score,Performance Score_Exceeds | Performance Score_Fully Meets | Performance Score_Needs Improvement | Performance Score_PIP
+Satisfaction Score,Engagement Score,Engagement Score_1 | Engagement Score_2 | Engagement Score_3 | Engagement Score_4 | Engagement Score_5
+Satisfaction Score,Work-Life Balance Score,Work-Life Balance Score_1 | Work-Life Balance Score_2 | Work-Life Balance Score_3 | Work-Life Balance Score_4 | Work-Life Balance Score_5

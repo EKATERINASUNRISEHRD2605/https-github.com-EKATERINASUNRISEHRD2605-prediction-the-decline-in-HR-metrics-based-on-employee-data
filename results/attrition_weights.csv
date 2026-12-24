@@ -1,0 +1,93 @@
+﻿coef_index,model_column,feature,category,feature_ru,weight
+73,cat__HasOvertime_Yes,HasOvertime,Yes,Переработки · да,0.7248083722433054
+87,cat__Work-Life Balance Score_1,Work-Life Balance Score,1,Баланс работы и личной жизни · 1 из 5,0.7103909841900602
+83,cat__Engagement Score_2,Engagement Score,2,Вовлечённость · 2 из 5,0.5002758922806244
+88,cat__Work-Life Balance Score_2,Work-Life Balance Score,2,Баланс работы и личной жизни · 2 из 5,0.48625016792409453
+82,cat__Engagement Score_1,Engagement Score,1,Вовлечённость · 1 из 5,0.39546221121372777
+65,cat__BusinessUnit_PYZ,BusinessUnit,PYZ,Код бизнес-подразделения · PYZ,0.34063152031823096
+11,num__BonusToSalary,BonusToSalary,,Размер премии относительно оклада,0.250179487745822
+78,cat__Performance Score_Exceeds,Performance Score,Exceeds,Оценка результативности · Превышает ожидания,0.18456191209072648
+6,num__TrainingSuccessRate,TrainingSuccessRate,,Доля успешно завершённых обучений,0.1783132555524904
+68,cat__BusinessUnit_WBL,BusinessUnit,WBL,Код бизнес-подразделения · WBL,0.1693464449107573
+47,cat__Title_Shared Services Manager,Title,Shared Services Manager,Должность · Руководитель общих сервисов,0.1628618427747185
+70,cat__EmployeeType_Full-Time,EmployeeType,Full-Time,Тип занятости · Полная занятость,0.14973504513927755
+46,cat__Title_Senior BI Developer,Title,Senior BI Developer,Должность · Старший разработчик систем бизнес-аналитики,0.14475583808856404
+36,cat__Title_IT Manager - Infra,Title,IT Manager - Infra,Должность · Руководитель ИТ-инфраструктуры,0.13664407177094773
+75,cat__Rec_Education Level_High School,Rec_Education Level,High School,Уровень образования при найме · Среднее образование,0.1185018811067186
+66,cat__BusinessUnit_SVG,BusinessUnit,SVG,Код бизнес-подразделения · SVG,0.11496021536353829
+15,num__HasTraining,HasTraining,,Наличие обучения,0.1140593929752307
+52,cat__Title_Sr. Network Engineer,Title,Sr. Network Engineer,Должность · Старший сетевой инженер,0.10479748828623348
+31,cat__Title_Director of Operations,Title,Director of Operations,Должность · Операционный директор,0.09614710170032367
+53,cat__DepartmentType_Admin Offices,DepartmentType,Admin Offices,Подразделение · Административный отдел,0.09558788032443781
+76,cat__Rec_Education Level_Master's Degree,Rec_Education Level,Master's Degree,Уровень образования при найме · Магистратура,0.09435549326956527
+42,cat__Title_Production Manager,Title,Production Manager,Должность · Руководитель производства,0.0830291622674272
+49,cat__Title_Software Engineering Manager,Title,Software Engineering Manager,Должность · Руководитель разработки ПО,0.08119384679670717
+25,cat__Title_BI Developer,Title,BI Developer,Должность · Разработчик систем бизнес-аналитики,0.06583544697185956
+60,cat__BusinessUnit_CCDR,BusinessUnit,CCDR,Код бизнес-подразделения · CCDR,0.06098598089222993
+5,num__TrainingCount,TrainingCount,,Количество пройденных обучений,0.059808266074930165
+17,num__UniqueTrainingPrograms,UniqueTrainingPrograms,,Количество разных программ обучения,0.058564816203982656
+13,num__OvertimeBelowMarket,OvertimeBelowMarket,,Переработки при окладе ниже рынка,0.05538504108700135
+23,cat__Title_Administrative Assistant,Title,Administrative Assistant,Должность · Административный ассистент,0.05197070406968227
+79,cat__Performance Score_Fully Meets,Performance Score,Fully Meets,Оценка результативности · Соответствует ожиданиям,0.051206891375402984
+37,cat__Title_IT Manager - Support,Title,IT Manager - Support,Должность · Руководитель ИТ-поддержки,0.048769601274155666
+24,cat__Title_Area Sales Manager,Title,Area Sales Manager,Должность · Территориальный менеджер по продажам,0.043850444646575275
+62,cat__BusinessUnit_MSC,BusinessUnit,MSC,Код бизнес-подразделения · MSC,0.03744914216961612
+28,cat__Title_Data Analyst,Title,Data Analyst,Должность · Аналитик данных,0.03020428614527896
+89,cat__Work-Life Balance Score_3,Work-Life Balance Score,3,Баланс работы и личной жизни · 3 из 5,0.02382140008063421
+8,num__TotalTrainingCost,TotalTrainingCost,,Общая стоимость обучения,0.02319002110394993
+14,num__DaysSinceTraining,DaysSinceTraining,,Дней с последнего обучения,0.019937710863307884
+56,cat__DepartmentType_Production,DepartmentType,Production,Подразделение · Производство,0.019372419924778186
+81,cat__Performance Score_PIP,Performance Score,PIP,Оценка результативности · План улучшения результативности,0.019040327944216243
+16,num__DaysFromApplicationToStart,DaysFromApplicationToStart,,Дней от отклика до начала работы,0.016063618733825252
+77,cat__Rec_Education Level_PhD,Rec_Education Level,PhD,Уровень образования при найме · Докторская степень (PhD),0.009806639591421855
+0,num__Salary,Salary,,Текущий оклад,0.006234557446355281
+12,num__TotalMonthlyPay,TotalMonthlyPay,,Месячная выплата с премией,0.004683558447727016
+58,cat__DepartmentType_Software Engineering,DepartmentType,Software Engineering,Подразделение · Разработка ПО,0.003123670526925625
+20,num__PredictedDesiredSalary,PredictedDesiredSalary,,Прогноз желаемой зарплаты,0.002686377756635039
+51,cat__Title_Sr. DBA,Title,Sr. DBA,Должность · Старший администратор баз данных,0.0025596878188578606
+45,cat__Title_Sales Manager,Title,Sales Manager,Должность · Менеджер по продажам,0.0019599799836804307
+27,cat__Title_CIO,Title,CIO,Должность · Директор по информационным технологиям,-0.004905514073545174
+2,num__MonthlyBonus,MonthlyBonus,,Месячная премия,-0.006679821120314918
+39,cat__Title_Network Engineer,Title,Network Engineer,Должность · Сетевой инженер,-0.01007932327181848
+18,num__HasInternalTraining,HasInternalTraining,,Наличие внутреннего обучения,-0.011205672528118054
+41,cat__Title_Principal Data Architect,Title,Principal Data Architect,Должность · Главный архитектор данных,-0.013311569952911283
+40,cat__Title_President & CEO,Title,President & CEO,Должность · Президент и генеральный директор,-0.013641738748757766
+54,cat__DepartmentType_Executive Office,DepartmentType,Executive Office,Подразделение · Офис руководства,-0.013641738748757766
+1,num__MarketSalary,MarketSalary,,Рыночный оклад по должности,-0.0193803892714175
+29,cat__Title_Data Architect,Title,Data Architect,Должность · Архитектор данных,-0.020172142461565016
+71,cat__EmployeeType_Part-Time,EmployeeType,Part-Time,Тип занятости · Частичная занятость,-0.02151518301837429
+33,cat__Title_Enterprise Architect,Title,Enterprise Architect,Должность · Корпоративный архитектор,-0.028040824354358528
+57,cat__DepartmentType_Sales,DepartmentType,Sales,Подразделение · Продажи,-0.03654061129910193
+61,cat__BusinessUnit_EW,BusinessUnit,EW,Код бизнес-подразделения · EW,-0.04405887786922842
+22,cat__Title_Accountant I,Title,Accountant I,Должность · Бухгалтер I категории,-0.04449817107497874
+44,cat__Title_Production Technician II,Title,Production Technician II,Должность · Техник производства II категории,-0.04595739699007888
+26,cat__Title_BI Director,Title,BI Director,Должность · Директор по бизнес-аналитике,-0.05858433981511422
+10,num__SalaryToMarket,SalaryToMarket,,Оклад относительно рынка,-0.06111879478321229
+19,num__HasExternalTraining,HasExternalTraining,,Наличие внешнего обучения,-0.06482403058015172
+35,cat__Title_IT Manager - DB,Title,IT Manager - DB,Должность · Руководитель команды баз данных,-0.06739309847502747
+4,num__Rec_Years of Experience,Rec_Years of Experience,,Опыт работы на момент найма,-0.07051096440356197
+67,cat__BusinessUnit_TNS,BusinessUnit,TNS,Код бизнес-подразделения · TNS,-0.07174662267849968
+55,cat__DepartmentType_IT/IS,DepartmentType,IT/IS,Подразделение · ИТ и информационные системы,-0.07240894009025524
+50,cat__Title_Sr. Accountant,Title,Sr. Accountant,Должность · Старший бухгалтер,-0.07474649544498418
+48,cat__Title_Software Engineer,Title,Software Engineer,Должность · Инженер-программист,-0.07807017626978147
+32,cat__Title_Director of Sales,Title,Director of Sales,Должность · Директор по продажам,-0.08235103592935761
+30,cat__Title_Database Administrator,Title,Database Administrator,Должность · Администратор баз данных,-0.10562695472367313
+43,cat__Title_Production Technician I,Title,Production Technician I,Должность · Техник производства I категории,-0.11384644705289339
+69,cat__EmployeeType_Contract,EmployeeType,Contract,Тип занятости · Контракт,-0.13272718148287616
+38,cat__Title_IT Support,Title,IT Support,Должность · Специалист ИТ-поддержки,-0.14873712737116934
+34,cat__Title_IT Director,Title,IT Director,Должность · Руководитель ИТ-направления,-0.1491244659469699
+7,num__TotalTrainingDays,TotalTrainingDays,,Общее число дней обучения,-0.15496777838995185
+63,cat__BusinessUnit_NEL,BusinessUnit,NEL,Код бизнес-подразделения · NEL,-0.1584094807485813
+84,cat__Engagement Score_3,Engagement Score,3,Вовлечённость · 3 из 5,-0.1654943393765593
+9,num__TenureAtSnapshot,TenureAtSnapshot,,Стаж в компании на дату среза,-0.17885588367680183
+59,cat__BusinessUnit_BPC,BusinessUnit,BPC,Код бизнес-подразделения · BPC,-0.21668259182489144
+74,cat__Rec_Education Level_Bachelor's Degree,Rec_Education Level,Bachelor's Degree,Уровень образования при найме · Бакалавриат,-0.22717133332967834
+64,cat__BusinessUnit_PL,BusinessUnit,PL,Код бизнес-подразделения · PL,-0.23698304989514485
+80,cat__Performance Score_Needs Improvement,Performance Score,Needs Improvement,Оценка результативности · Требуется улучшение,-0.25931645077231813
+21,num__PredictedSatisfactionScore,PredictedSatisfactionScore,,Прогноз удовлетворённости условиями труда,-0.26087721862924845
+86,cat__Engagement Score_5,Engagement Score,5,Вовлечённость · 5 из 5,-0.3470032492214068
+85,cat__Engagement Score_4,Engagement Score,4,Вовлечённость · 4 из 5,-0.3877478342583593
+3,num__Current Employee Rating,Current Employee Rating,,Текущая оценка сотрудника,-0.44085517187269213
+90,cat__Work-Life Balance Score_4,Work-Life Balance Score,4,Баланс работы и личной жизни · 4 из 5,-0.4664799883780405
+72,cat__HasOvertime_No,HasOvertime,No,Переработки · нет,-0.7293156916052785
+91,cat__Work-Life Balance Score_5,Work-Life Balance Score,5,Баланс работы и личной жизни · 5 из 5,-0.7584898831787216
